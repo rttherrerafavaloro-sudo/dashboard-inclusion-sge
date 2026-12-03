@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:22:48.635388+00:00",
+  "generatedAt": "2026-12-03T02:51:54.733457+00:00",
   "boardUrl": "https://trello.com/b/6Ve8yJxP/inclusi%C3%B3n-tecnol%C3%B3gica-sge",
   "metrics": {
     "total": 54,
@@ -50,6 +50,25 @@
       "createdAt": "2026-02-13T18:10:47.730Z",
       "description": "",
       "images": []
+    },
+    {
+      "id": "6b0eb5d84edb18cb5b0d6045",
+      "title": "Encuentro de la militancia 28/11 fuerza patria 18:30",
+      "url": "https://trello.com/c/m7XAr0JV/62-encuentro-de-la-militancia-28-11-fuerza-patria-1830",
+      "area": "Tareas 2026",
+      "completed": true,
+      "closed": false,
+      "due": null,
+      "lastActivity": "2026-12-02T21:36:07.810Z",
+      "createdAt": "2026-12-01T11:56:08.553Z",
+      "description": "",
+      "images": [
+        {
+          "name": "1000585035.jpg",
+          "url": "https://trello.com/1/cards/6b0eb5d84edb18cb5b0d6045/attachments/6b0eb624082d743c663e2130/download/1000585035.jpg",
+          "mimeType": "image/jpeg"
+        }
+      ]
     },
     {
       "id": "698f691f6ac87582dab76099",
@@ -817,6 +836,13 @@
   ],
   "timeline": [
     {
+      "cardId": "6b0eb5d84edb18cb5b0d6045",
+      "date": "2026-12-02T21:36:07.855Z",
+      "type": "updateCard",
+      "cardTitle": "Encuentro de la militancia 28/11 fuerza patria 18:30",
+      "area": "Tareas 2026"
+    },
+    {
       "cardId": "6afb0f226d7b1a9a3482a487",
       "date": "2026-11-16T18:48:58.864Z",
       "type": "updateCard",
@@ -1182,7 +1208,7 @@
     }
   ],
   "privacy": {
-    "publicCardCount": 52,
+    "publicCardCount": 53,
     "rules": "Solo se publican tarjetas con etiqueta PUBLICAR. Descripciones e imágenes requieren etiquetas adicionales. Comentarios y nombres de integrantes nunca se publican."
   }
 }
