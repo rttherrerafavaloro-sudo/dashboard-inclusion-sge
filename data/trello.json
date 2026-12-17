@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:25:30.905448+00:00",
+  "generatedAt": "2026-12-17T22:14:05.948947+00:00",
   "boardUrl": "https://trello.com/b/6Ve8yJxP/inclusi%C3%B3n-tecnol%C3%B3gica-sge",
   "metrics": {
     "total": 54,
@@ -309,19 +309,6 @@
       ]
     },
     {
-      "id": "69bd3fa2a095cd0d477cf1d7",
-      "title": "CITAR EMEI SECUNDARIO PARA CAPACITAR",
-      "url": "https://trello.com/c/wVEUmiSo/30-citar-emei-secundario-para-capacitar",
-      "area": "SGE",
-      "completed": true,
-      "closed": false,
-      "due": null,
-      "lastActivity": "2026-11-14T16:26:12.599Z",
-      "createdAt": "2026-03-20T12:37:54.380Z",
-      "description": "Capacitados el 27/03",
-      "images": []
-    },
-    {
       "id": "69bd3fcd1284c70c1e229232",
       "title": "CITAR EPEIM SECUNDARIO",
       "url": "https://trello.com/c/6kG4MEjm/31-citar-epeim-secundario",
@@ -332,6 +319,19 @@
       "lastActivity": "2026-11-14T16:25:59.762Z",
       "createdAt": "2026-03-20T12:38:37.438Z",
       "description": "Capacitados el 18/03",
+      "images": []
+    },
+    {
+      "id": "69bd3fa2a095cd0d477cf1d7",
+      "title": "CITAR EMEI SECUNDARIO PARA CAPACITAR",
+      "url": "https://trello.com/c/wVEUmiSo/30-citar-emei-secundario-para-capacitar",
+      "area": "SGE",
+      "completed": true,
+      "closed": false,
+      "due": null,
+      "lastActivity": "2026-11-14T16:26:12.599Z",
+      "createdAt": "2026-03-20T12:37:54.380Z",
+      "description": "Capacitados el 27/03",
       "images": []
     },
     {
@@ -503,19 +503,6 @@
       "images": []
     },
     {
-      "id": "699dbfc2c8aa028014164102",
-      "title": "Promociones Instituciones Privadas",
-      "url": "https://trello.com/c/l8EmSZNF/10-promociones-instituciones-privadas",
-      "area": "SGE",
-      "completed": true,
-      "closed": false,
-      "due": null,
-      "lastActivity": "2026-11-14T16:27:43.379Z",
-      "createdAt": "2026-02-24T15:12:02.753Z",
-      "description": "",
-      "images": []
-    },
-    {
       "id": "6a9ae562de617eeae614525c",
       "title": "Expo nivel inicial 26 y 27 de agosto (javi, carla, cesar y juanma)",
       "url": "https://trello.com/c/C1VbYC05/43-expo-nivel-inicial-26-y-27-de-agosto-javi-carla-cesar-y-juanma",
@@ -533,6 +520,19 @@
           "mimeType": "image/jpeg"
         }
       ]
+    },
+    {
+      "id": "699dbfc2c8aa028014164102",
+      "title": "Promociones Instituciones Privadas",
+      "url": "https://trello.com/c/l8EmSZNF/10-promociones-instituciones-privadas",
+      "area": "SGE",
+      "completed": true,
+      "closed": false,
+      "due": null,
+      "lastActivity": "2026-11-14T16:27:43.379Z",
+      "createdAt": "2026-02-24T15:12:02.753Z",
+      "description": "",
+      "images": []
     },
     {
       "id": "6a9ae5cf6a9593c2249c8d3e",
@@ -612,19 +612,6 @@
       "images": []
     },
     {
-      "id": "6aa2ce93172cff13f020f8e7",
-      "title": "Capacitación SGE Mision salesiana secundario, Don bosco secundario 10/9",
-      "url": "https://trello.com/c/FRh1gGex/48-capacitaci%C3%B3n-sge-mision-salesiana-secundario-don-bosco-secundario-10-9",
-      "area": "SGE",
-      "completed": true,
-      "closed": false,
-      "due": null,
-      "lastActivity": "2026-11-14T16:28:33.510Z",
-      "createdAt": "2026-09-10T15:36:51.818Z",
-      "description": "",
-      "images": []
-    },
-    {
       "id": "6ab295f9c355ce1a3e92c791",
       "title": "Capacitación SGE EPEIM secundaria Javi 22/09",
       "url": "https://trello.com/c/Mn5nRbKW/49-capacitaci%C3%B3n-sge-epeim-secundaria-javi-22-09",
@@ -638,6 +625,19 @@
       "images": []
     },
     {
+      "id": "6aa2ce93172cff13f020f8e7",
+      "title": "Capacitación SGE Mision salesiana secundario, Don bosco secundario 10/9",
+      "url": "https://trello.com/c/FRh1gGex/48-capacitaci%C3%B3n-sge-mision-salesiana-secundario-don-bosco-secundario-10-9",
+      "area": "SGE",
+      "completed": true,
+      "closed": false,
+      "due": null,
+      "lastActivity": "2026-11-14T16:28:33.510Z",
+      "createdAt": "2026-09-10T15:36:51.818Z",
+      "description": "",
+      "images": []
+    },
+    {
       "id": "6ab3d32a8f52196208ce52b3",
       "title": "24/09 Acercamiento Módulo calificaciones y portal familias equipo de gestion escuela 2,4,7,8,10 y 14",
       "url": "https://trello.com/c/8PIFQOIs/50-24-09-acercamiento-m%C3%B3dulo-calificaciones-y-portal-familias-equipo-de-gestion-escuela-247810-y-14",
@@ -647,19 +647,6 @@
       "due": null,
       "lastActivity": "2026-11-14T16:28:39.048Z",
       "createdAt": "2026-09-23T13:24:58.926Z",
-      "description": "",
-      "images": []
-    },
-    {
-      "id": "69bd3e7c85ac1a96ff525084",
-      "title": "INGRESANTES PRIMER AÑO EMEI PRIMARIO",
-      "url": "https://trello.com/c/i1ScxxxM/28-ingresantes-primer-a%C3%B1o-emei-primario",
-      "area": "SGE",
-      "completed": true,
-      "closed": false,
-      "due": null,
-      "lastActivity": "2026-11-14T16:28:53.058Z",
-      "createdAt": "2026-03-20T12:33:00.334Z",
       "description": "",
       "images": []
     },
@@ -681,6 +668,19 @@
           "mimeType": "image/jpeg"
         }
       ]
+    },
+    {
+      "id": "69bd3e7c85ac1a96ff525084",
+      "title": "INGRESANTES PRIMER AÑO EMEI PRIMARIO",
+      "url": "https://trello.com/c/i1ScxxxM/28-ingresantes-primer-a%C3%B1o-emei-primario",
+      "area": "SGE",
+      "completed": true,
+      "closed": false,
+      "due": null,
+      "lastActivity": "2026-11-14T16:28:53.058Z",
+      "createdAt": "2026-03-20T12:33:00.334Z",
+      "description": "",
+      "images": []
     },
     {
       "id": "6ac7a94b6f1d0cdd575add66",
